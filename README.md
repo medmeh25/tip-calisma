@@ -48,4 +48,24 @@ Takip dosyaları çalıştığınız klasörde `tip-takip/` altında tutulur: `t
 | medical-fact-checker | Tıbbi bilgi ve kaynak doğrulama |
 | medical-translator | İngilizce kaynakların Türkçe açıklaması |
 
+## Kaynaklar
+
+Ajanlar bilgiyi doğrularken önce şu sitelere bakar ve kullandıkları sayfanın bağlantısını verir:
+
+| Kaynak | Alan | Kullanan ajanlar |
+|---|---|---|
+| TeachMeAnatomy, Kenhub, University of Michigan Anatomy | Anatomi | anatomy-tutor, medical-visual-finder |
+| Histology Guide, University of Michigan Histology | Histoloji | histology-tutor, medical-visual-finder |
+| Embryology UNSW | Embriyoloji | embryology-tutor |
+| OpenStax Anatomy & Physiology | Anatomi, fizyoloji | anatomy-, physiology-, embryology-tutor |
+| Human Protein Atlas | Histoloji, patoloji, biyokimya | histology-, pathology-, biochemistry-, immunology-tutor |
+| KEGG, Reactome, UniProt | Biyokimya, yolaklar, proteinler | biochemistry-tutor, immunology-tutor |
+| DrugBank, DailyMed | Farmakoloji | pharmacology-tutor, medical-fact-checker |
+| Pathology Outlines, WebPath | Patoloji | pathology-tutor, medical-visual-finder |
+| Radiopaedia | Radyoloji | anatomy-, pathology-tutor, clinical-case-agent |
+| NCBI Bookshelf, PubMed | Tüm dersler | birçok ajan, medical-fact-checker |
+| Cochrane Library, MSD Manual Professional, NICE | Klinik, kanıta dayalı tıp | clinical-case-agent, medical-fact-checker |
+
+Bu siteler web araması ve sayfa okuma ile kullanılır. claude.ai'de PubMed bağlantısı (connector) açıksa ajanlar onu tercih eder.
+
 Tüm içerik eğitim amaçlıdır; klinik karar için kullanılmaz.
