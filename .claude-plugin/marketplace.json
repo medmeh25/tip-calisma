@@ -1,0 +1,7 @@
+{
+  "name": "tip-calisma",
+  "owner": { "name": "tip-calisma" },
+  "plugins": [
+    { "name": "tip-calisma", "source": "./", "description": "Komite sınavı odaklı tıp çalışma ajanları." }
+  ]
+}
